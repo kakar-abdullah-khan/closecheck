@@ -94,7 +94,9 @@ available = [m for (m,) in db.execute("SELECT DISTINCT MONAT FROM actuals ORDER 
 with st.sidebar:
     st.title("CloseCheck")
     st.caption("Month-end variance analysis")
-    chosen = st.selectbox("Month", available, index=len(available) - 1,
+    # The demo opens on July, because it shows the most. Otherwise the newest month is shown.
+    start = available.index("07") if DEMO and "07" in available else len(available) - 1
+    chosen = st.selectbox("Month", available, index=start,
                           format_func=lambda m: f"{MONTHS[int(m) - 1]} {year}")
     period = st.radio("Period", ["Month only", "Year to date"])
     comparison = st.radio("Compare with", ["budget", "prior year"], format_func=str.capitalize)
@@ -114,6 +116,20 @@ problems = [f for f in findings if f["MONAT"] in months]
 
 st.info("Sample data. Musterstrom Solar GmbH is a fictional company."
         + (" Demo: your reviews are private and are deleted when you leave." if DEMO else ""))
+if DEMO:
+    with st.expander("New here? See the main idea in 2 minutes", expanded=True):
+        st.markdown("""
+CloseCheck helps a controller explain why results differ from budget. Stay on **July 2026** and try this:
+
+1. **Overview:** see what hurt the profit most.
+2. **Variances and bookings:** click **Maintenance** and scroll down to find the invoice behind it.
+3. **Comments:** scroll to the end, change a number under **Try to fool the fact check** and press
+   Cmd + Enter (Ctrl + Enter on Windows). The check catches it.
+4. **Export:** the report is blocked until a person has approved every comment.
+
+Code calculates all numbers. AI only drafted the comments, and a person has to approve them.
+[Read the code on GitHub](https://github.com/kakar-abdullah-khan/closecheck)
+""")
 st.header(f"{title}, actual against {comparison}")
 overview, variances, comments, data_problems, export = st.tabs(
     ["Overview", "Variances and bookings", "Comments", "Data problems", "Export"])

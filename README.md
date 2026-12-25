@@ -3,6 +3,8 @@
 A small month-end variance analysis tool for controllers. It checks the bookings, compares actual
 results with budget and prior year, and prepares comments that a person has to approve.
 
+**[Try the live demo](https://closecheck.streamlit.app)** (it may need a moment to wake up)
+
 **All data is invented.** Musterstrom Solar GmbH does not exist, and nothing comes from a real employer.
 
 ![Overview for July 2026](images/overview.png)
@@ -32,7 +34,7 @@ results with budget and prior year, and prepares comments that a person has to a
 | Planted booking errors found | 15 of 15 |
 | False alarms | 0 |
 | Falsified amounts, percentages and document numbers caught in comments | 202 of 202 |
-| Automatic tests passed | 109 |
+| Automatic tests passed | 110 |
 
 The sample data and the checks have the same author, so real company data would be harder.
 The time saving has not been measured yet.

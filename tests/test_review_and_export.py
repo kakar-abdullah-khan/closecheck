@@ -225,3 +225,13 @@ def test_demo_visitors_do_not_share_a_log(tmp_path, monkeypatch):
     assert not first.exception and not second.exception
     assert approvals(first) == 2 and approvals(second) == 3
     assert not path.exists()
+
+
+def test_guide_appears_only_in_the_demo(tmp_path, monkeypatch):
+    monkeypatch.setattr(review.open_reviews, "__defaults__", (tmp_path / "reviews.db",))
+    guide = lambda app: any("New here?" in e.label for e in app.expander)
+    normal = AppTest.from_file(str(ROOT / "app.py"), default_timeout=60).run()
+    assert not guide(normal) and normal.sidebar.selectbox[0].value == "12"
+    monkeypatch.setenv("CLOSECHECK_DEMO", "1")
+    demo = AppTest.from_file(str(ROOT / "app.py"), default_timeout=60).run()
+    assert not demo.exception and guide(demo) and demo.sidebar.selectbox[0].value == "07"
