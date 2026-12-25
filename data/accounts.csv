@@ -1,0 +1,21 @@
+HKONT,NAME,TYPE,REPORT_LINE
+400000,Electricity sales,revenue,Electricity revenue
+401000,Battery trading revenue,revenue,Battery and grid service revenue
+402000,Grid service revenue,revenue,Battery and grid service revenue
+500000,Maintenance contracts,cost,Maintenance
+501000,Repairs and spare parts,cost,Maintenance
+510000,Grid fees,cost,Grid fees
+520000,Land lease,cost,Land lease
+530000,Insurance,cost,Insurance
+600000,Salaries,cost,Personnel
+601000,"Social security, employer share",cost,Personnel
+610000,IT licences and services,cost,IT
+620000,Travel,cost,Other operating costs
+621000,Legal and audit,cost,Other operating costs
+622000,Office costs,cost,Other operating costs
+700000,Depreciation,cost,Depreciation
+100000,Accumulated depreciation,balance_sheet,
+120000,Trade receivables,balance_sheet,
+160000,Trade payables,balance_sheet,
+170000,Accrued liabilities,balance_sheet,
+175000,Payroll liabilities,balance_sheet,

@@ -1,0 +1,22 @@
+ID,RECORD,TYPE,FILE,GJAHR,MONAT,BELNR,BUZEI,HKONT,KOSTL,AMOUNT,COST_EFFECT,RELATED_BELNR,WHY,CORRECTION
+E01,error,unknown_account,actuals.csv,2026,01,1900000008,001,625000,1000,2088.11,-2088.11,,"Account 625000 is not in accounts.csv, so the cost falls out of the report",Post to 622000 or add the account to the list
+E02,error,unbalanced_document,actuals.csv,2026,02,1900000036,002,160000,,2700.00,0.00,,"Digits swapped: 2592.47 was typed as 5292.47, so debits and credits differ",Correct the amount
+E03,error,missing_cost_centre,actuals.csv,2026,03,1900000083,001,610000,,3177.88,0.00,,Cost line has no cost centre (should be 1000); no site carries this cost,Add cost centre 1000
+E04,error,duplicate_invoice,actuals.csv,2026,04,1900000111,,501000,2300,14800.00,14800.00,1900000097,"Same vendor, amount and invoice number booked twice",Reverse the second document
+E05,error,missing_cost_centre,actuals.csv,2026,05,1900000140,001,501000,,4081.07,0.00,,Cost line has no cost centre (should be 2300); no site carries this cost,Add cost centre 2300
+E06,error,missing_accrual,actuals.csv,2026,05,,,510000,2300,17900.00,-17900.00,1900000169,Cost belongs to this month but nothing was booked; next month carries two months of cost,Post the accrual
+E07,error,unbalanced_document,actuals.csv,2026,06,1900000151,001,500000,2100,27000.00,27000.00,,"Digits swapped: 14000.00 was typed as 41000.00, so debits and credits differ",Correct the amount
+E08,error,unusual_manual_posting,actuals.csv,2026,07,1000000001,001,622000,1000,185000.00,185000.00,,Large round manual posting at month-end with no invoice and no clear reason,Ask who posted it and for supporting documents
+E09,error,wrong_period,actuals.csv,2026,08,1900000208,001,501000,2100,2766.31,2766.31,,Service is for 09/2026 but it was posted in 08/2026; cost in 09 is too low by the same amount,Move the cost to period 09
+E10,error,wrong_period,actuals.csv,2026,09,1900000260,001,520000,2200,4000.00,4000.00,,Service is for 10/2026 but it was posted in 09/2026; cost in 10 is too low by the same amount,Move the cost to period 10
+E11,error,duplicate_invoice,actuals.csv,2026,10,1900000291,,610000,1000,28000.00,28000.00,1900000273,"Same vendor, amount and invoice number booked twice, invoice number typed differently",Reverse the second document
+E12,error,missing_cost_centre,actuals.csv,2026,10,1900000276,001,620000,,976.33,0.00,,Cost line has no cost centre (should be 1000); no site carries this cost,Add cost centre 1000
+E13,error,unusual_manual_posting,actuals.csv,2026,11,1000000003,001,500000,2300,96000.00,-96000.00,,Large round manual posting at month-end with no invoice and no clear reason,Ask who posted it and for supporting documents
+E14,error,unknown_account,actuals.csv,2026,11,1900000307,001,519000,2200,1660.57,-1660.57,,"Account 519000 is not in accounts.csv, so the cost falls out of the report",Post to 501000 or add the account to the list
+E15,error,missing_accrual,actuals.csv,2026,12,,,621000,1000,45000.00,-45000.00,,Cost belongs to this month but nothing was booked,Post the accrual
+L01,lookalike,duplicate_invoice,actuals.csv,2026,09,1900000259,,501000,2300,3250.00,0.00,1900000246,"Same vendor and amount, but two different invoice numbers",None
+L02,lookalike,unusual_manual_posting,actuals.csv,2026,07,1900000180,001,501000,2200,78400.00,0.00,,"Large, but a normal vendor invoice with a clear reason",None
+L03,lookalike,unusual_manual_posting,actuals.csv,2026,08,1000000002,,500000,2310,1200.00,0.00,,"Manual, but small and it only moves cost between two cost centres",None
+L04,lookalike,missing_accrual,actuals.csv,2026,08,,,620000,1000,1500.00,0.00,,"Travel is budgeted but nothing is booked, because nobody travelled",None
+L05,lookalike,wrong_period,actuals.csv,2026,10,1900000278,001,510000,2100,14473.35,0.00,,"Invoice for 09/2026 posted in October, but September has an accrual that was reversed",None
+L06,lookalike,unbalanced_document,actuals.csv,2026,06,3000000078,,600000,1000,67500.00,0.00,,"Three lines: no single debit equals the credit, but the totals match",None

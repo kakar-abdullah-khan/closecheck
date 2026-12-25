@@ -1,0 +1,527 @@
+{
+ "origin": "Saved examples, drafted by Claude in a chat on 25 December 2026 from the packages built by commentary.py. Not generated live.",
+ "comments": [
+  {
+   "month": "04",
+   "line": "Electricity revenue",
+   "comparison": "budget",
+   "fingerprint": "7f2b8ada17d52105",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Electricity revenue was EUR 72,338 (16.9%) below budget. The volume effect was EUR -80,160 and the price effect EUR +7,822.",
+     "de": "Die Stromerlöse lagen 72.338 EUR (16,9 %) unter Budget. Der Mengeneffekt betrug -80.160 EUR, der Preiseffekt +7.822 EUR."
+    },
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "All three sites sold less electricity than planned. The largest volume effect was at Sued, with EUR -37,680.",
+     "de": "Alle drei Standorte verkauften weniger Strom als geplant. Der größte Mengeneffekt entstand in Süd mit -37.680 EUR."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "report"
+     ],
+     "en": "The reason for the lower volume is not in the bookings: cause not visible in the data. Was there less sun than planned, or were there outages?",
+     "de": "Der Grund für die geringere Menge steht nicht in den Buchungen: Ursache in den Daten nicht sichtbar. Gab es weniger Sonne als geplant oder Ausfälle?"
+    }
+   ]
+  },
+  {
+   "month": "04",
+   "line": "Maintenance",
+   "comparison": "budget",
+   "fingerprint": "8b5dbfd491025637",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Maintenance was EUR 27,882 (41.6%) above budget. Almost all of it comes from repairs and spare parts at Solar park Sued, which were EUR 28,040 above budget.",
+     "de": "Die Instandhaltung lag 27.882 EUR (41,6 %) über Budget. Fast alles entfällt auf Reparaturen und Ersatzteile im Solarpark Süd, die 28.040 EUR über Budget lagen."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "1900000097",
+      "1900000111"
+     ],
+     "en": "A module cleaning for EUR 14,800 was booked in documents 1900000097 and 1900000111.",
+     "de": "Eine Modulreinigung über 14.800 EUR wurde in den Belegen 1900000097 und 1900000111 gebucht."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding",
+      "1900000111"
+     ],
+     "en": "Both documents have the same vendor, amount and invoice number, so 1900000111 may be a duplicate. Should it be reversed?",
+     "de": "Beide Belege haben denselben Lieferanten, Betrag und dieselbe Rechnungsnummer; 1900000111 ist möglicherweise doppelt gebucht. Soll der Beleg storniert werden?"
+    }
+   ]
+  },
+  {
+   "month": "05",
+   "line": "Grid fees",
+   "comparison": "budget",
+   "fingerprint": "da15fb699886decb",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Grid fees were EUR 17,964 (47.8%) below budget. Solar park Sued shows only EUR 33 instead of the planned EUR 18,075.",
+     "de": "Die Netzentgelte lagen 17.964 EUR (47,8 %) unter Budget. Der Solarpark Süd zeigt nur 33 EUR statt der geplanten 18.075 EUR."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "finding",
+      "1900000169"
+     ],
+     "en": "The saving is probably not real. The invoice for 05/2026 (document 1900000169) was only posted in 06/2026, and no accrual was booked.",
+     "de": "Die Einsparung ist wahrscheinlich nicht echt. Die Rechnung für 05/2026 (Beleg 1900000169) wurde erst in 06/2026 gebucht, und es fehlt eine Rückstellung."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding",
+      "1900000169"
+     ],
+     "en": "Can the missing accrual for 05/2026 be posted? The later invoice was EUR 17,899.50.",
+     "de": "Kann die fehlende Rückstellung für 05/2026 nachgebucht werden? Die spätere Rechnung betrug 17.899,50 EUR."
+    }
+   ]
+  },
+  {
+   "month": "06",
+   "line": "Electricity revenue",
+   "comparison": "budget",
+   "fingerprint": "e560f0b86957bf0b",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Electricity revenue was EUR 41,870 (8.6%) below budget, although more electricity was sold than planned. The volume effect was EUR +18,704 and the price effect EUR -60,574.",
+     "de": "Die Stromerlöse lagen 41.870 EUR (8,6 %) unter Budget, obwohl mehr Strom verkauft wurde als geplant. Der Mengeneffekt betrug +18.704 EUR, der Preiseffekt -60.574 EUR."
+    },
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "The price was below budget at all three sites, so this does not look like a problem at a single site.",
+     "de": "Der Preis lag an allen drei Standorten unter Budget; das spricht gegen ein Problem an einem einzelnen Standort."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "report"
+     ],
+     "en": "Why the price was lower is not in the bookings: cause not visible in the data. Were market prices lower than assumed in the budget?",
+     "de": "Warum der Preis niedriger war, steht nicht in den Buchungen: Ursache in den Daten nicht sichtbar. Waren die Marktpreise niedriger als im Budget angenommen?"
+    }
+   ]
+  },
+  {
+   "month": "06",
+   "line": "Maintenance",
+   "comparison": "budget",
+   "fingerprint": "47f882ec787ca59a",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Maintenance was EUR 26,012 (38.8%) above budget. The maintenance contract at Solar park Nord shows EUR 41,000 instead of the planned EUR 14,000.",
+     "de": "Die Instandhaltung lag 26.012 EUR (38,8 %) über Budget. Der Wartungsvertrag im Solarpark Nord zeigt 41.000 EUR statt der geplanten 14.000 EUR."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "finding",
+      "1900000151"
+     ],
+     "en": "This is probably a typing error. Document 1900000151 has debits of EUR 41,000 but credits of EUR 14,000.",
+     "de": "Wahrscheinlich liegt ein Tippfehler vor. Beleg 1900000151 hat 41.000 EUR im Soll, aber 14.000 EUR im Haben."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding",
+      "1900000151"
+     ],
+     "en": "Which amount is on the original invoice for document 1900000151?",
+     "de": "Welcher Betrag steht auf der Originalrechnung zu Beleg 1900000151?"
+    }
+   ]
+  },
+  {
+   "month": "06",
+   "line": "Grid fees",
+   "comparison": "budget",
+   "fingerprint": "622cdccb2b06a019",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Grid fees were EUR 18,378 (48.3%) above budget. Almost all of it comes from Solar park Sued, which was EUR 18,100 above budget.",
+     "de": "Die Netzentgelte lagen 18.378 EUR (48,3 %) über Budget. Fast alles entfällt auf den Solarpark Süd, der 18.100 EUR über Budget lag."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "finding",
+      "1900000169",
+      "3000000084"
+     ],
+     "en": "Two months of cost are booked in one month: the invoice for 05/2026 (document 1900000169, EUR 17,899.50) and the accrual for 06/2026 (document 3000000084, EUR 18,500).",
+     "de": "In einem Monat sind die Kosten für zwei Monate gebucht: die Rechnung für 05/2026 (Beleg 1900000169, 17.899,50 EUR) und die Rückstellung für 06/2026 (Beleg 3000000084, 18.500 EUR)."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding",
+      "1900000169"
+     ],
+     "en": "Can the cost in document 1900000169 be moved to 05/2026, where the accrual is missing?",
+     "de": "Können die Kosten aus Beleg 1900000169 nach 05/2026 verschoben werden, wo die Rückstellung fehlt?"
+    }
+   ]
+  },
+  {
+   "month": "07",
+   "line": "Electricity revenue",
+   "comparison": "budget",
+   "fingerprint": "ff012d9fc409a130",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Electricity revenue was EUR 100,452 (20.3%) below budget. The volume effect was EUR -46,683 and the price effect EUR -53,769.",
+     "de": "Die Stromerlöse lagen 100.452 EUR (20,3 %) unter Budget. Der Mengeneffekt betrug -46.683 EUR, der Preiseffekt -53.769 EUR."
+    },
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Most of the volume effect comes from Solar park Mitte, with EUR -43,092. The price was below budget at all three sites.",
+     "de": "Der größte Teil des Mengeneffekts entfällt mit -43.092 EUR auf den Solarpark Mitte. Der Preis lag an allen drei Standorten unter Budget."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "report"
+     ],
+     "en": "The revenue bookings do not show why: cause not visible in the data. Was there an outage at Mitte, and were market prices lower than assumed?",
+     "de": "Die Erlösbuchungen zeigen den Grund nicht: Ursache in den Daten nicht sichtbar. Gab es einen Ausfall in Mitte, und waren die Marktpreise niedriger als angenommen?"
+    }
+   ]
+  },
+  {
+   "month": "07",
+   "line": "Maintenance",
+   "comparison": "budget",
+   "fingerprint": "87e82114c13d1bc0",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Maintenance was EUR 77,770 (116.1%) above budget. Repairs and spare parts at Solar park Mitte were EUR 82,273 instead of the planned EUR 4,000.",
+     "de": "Die Instandhaltung lag 77.770 EUR (116,1 %) über Budget. Reparaturen und Ersatzteile im Solarpark Mitte kosteten 82.273 EUR statt der geplanten 4.000 EUR."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "1900000180"
+     ],
+     "en": "The main cause is an inverter replacement for EUR 78,400 (document 1900000180).",
+     "de": "Hauptursache ist ein Wechselrichtertausch für 78.400 EUR (Beleg 1900000180)."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "1900000180"
+     ],
+     "en": "Is the inverter in document 1900000180 covered by warranty or insurance, and should it be capitalised instead of expensed?",
+     "de": "Ist der Wechselrichter aus Beleg 1900000180 durch Garantie oder Versicherung gedeckt, und sollte er aktiviert statt als Aufwand gebucht werden?"
+    }
+   ]
+  },
+  {
+   "month": "07",
+   "line": "Other operating costs",
+   "comparison": "budget",
+   "fingerprint": "49cbe63133c03da8",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Other operating costs were EUR 184,702 (2,173.0%) above budget. The difference is in office costs at head office.",
+     "de": "Die sonstigen Betriebskosten lagen 184.702 EUR (2.173,0 %) über Budget. Die Abweichung liegt bei den Bürokosten der Zentrale."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "finding",
+      "1000000001"
+     ],
+     "en": "It comes from one manual posting of EUR 185,000 with the text 'Correction misc' (document 1000000001). The text gives no reason.",
+     "de": "Sie stammt aus einer manuellen Buchung über 185.000 EUR mit dem Text 'Correction misc' (Beleg 1000000001). Der Text nennt keinen Grund."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding",
+      "1000000001"
+     ],
+     "en": "Who posted document 1000000001, what is it for, and is there supporting paperwork? It should be clarified before the report is released.",
+     "de": "Wer hat Beleg 1000000001 gebucht, wofür, und gibt es Unterlagen dazu? Das sollte vor der Freigabe des Berichts geklärt werden."
+    }
+   ]
+  },
+  {
+   "month": "09",
+   "line": "Grid fees",
+   "comparison": "budget",
+   "fingerprint": "08005814a91f2196",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Grid fees were EUR 11,710 (35.1%) above budget. All three sites were higher: Sued by EUR 5,754, Nord by EUR 3,825 and Mitte by EUR 2,131.",
+     "de": "Die Netzentgelte lagen 11.710 EUR (35,1 %) über Budget. Alle drei Standorte lagen höher: Süd um 5.754 EUR, Nord um 3.825 EUR und Mitte um 2.131 EUR."
+    },
+    {
+     "kind": "fact",
+     "sources": [
+      "3000000129",
+      "3000000127",
+      "3000000128"
+     ],
+     "en": "The accruals for 09/2026 were EUR 21,800 for Sued, EUR 14,500 for Nord and EUR 8,800 for Mitte.",
+     "de": "Die Rückstellungen für 09/2026 betrugen 21.800 EUR für Süd, 14.500 EUR für Nord und 8.800 EUR für Mitte."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "report"
+     ],
+     "en": "The booking texts give no reason: cause not visible in the data. Has the grid operator raised its tariff?",
+     "de": "Die Buchungstexte nennen keinen Grund: Ursache in den Daten nicht sichtbar. Hat der Netzbetreiber den Tarif erhöht?"
+    }
+   ]
+  },
+  {
+   "month": "09",
+   "line": "Other operating costs",
+   "comparison": "budget",
+   "fingerprint": "5332812af96158de",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Other operating costs were EUR 15,777 (185.6%) above budget. Legal and audit costs were EUR 16,084 above budget.",
+     "de": "Die sonstigen Betriebskosten lagen 15.777 EUR (185,6 %) über Budget. Die Rechts- und Prüfungskosten lagen 16.084 EUR über Budget."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "1900000238"
+     ],
+     "en": "The main cause is an invoice of EUR 16,500 for legal fees in a lease dispute (document 1900000238).",
+     "de": "Hauptursache ist eine Rechnung über 16.500 EUR für Anwaltskosten in einem Pachtstreit (Beleg 1900000238)."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "1900000238"
+     ],
+     "en": "Will the dispute behind document 1900000238 lead to further costs that need a provision?",
+     "de": "Führt der Streit hinter Beleg 1900000238 zu weiteren Kosten, für die eine Rückstellung nötig ist?"
+    }
+   ]
+  },
+  {
+   "month": "10",
+   "line": "Grid fees",
+   "comparison": "budget",
+   "fingerprint": "43c9542e47cae63f",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Grid fees were EUR 10,575 (35.1%) above budget. All three sites were higher: Sued by EUR 5,108, Nord by EUR 3,323 and Mitte by EUR 2,144.",
+     "de": "Die Netzentgelte lagen 10.575 EUR (35,1 %) über Budget. Alle drei Standorte lagen höher: Süd um 5.108 EUR, Nord um 3.323 EUR und Mitte um 2.144 EUR."
+    },
+    {
+     "kind": "fact",
+     "sources": [
+      "1900000275",
+      "3000000137"
+     ],
+     "en": "The invoice for Sued for 09/2026 was EUR 21,782.92 (document 1900000275), close to the accrual of EUR 21,800. The higher level is therefore confirmed by an invoice.",
+     "de": "Die Rechnung für Süd für 09/2026 betrug 21.782,92 EUR (Beleg 1900000275) und lag nahe an der Rückstellung von 21.800 EUR. Das höhere Niveau ist damit durch eine Rechnung bestätigt."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "report"
+     ],
+     "en": "The booking texts give no reason: cause not visible in the data. Has the tariff changed, and should the forecast be adjusted?",
+     "de": "Die Buchungstexte nennen keinen Grund: Ursache in den Daten nicht sichtbar. Hat sich der Tarif geändert, und sollte die Prognose angepasst werden?"
+    }
+   ]
+  },
+  {
+   "month": "10",
+   "line": "IT",
+   "comparison": "budget",
+   "fingerprint": "ed5d1512fe8bdc2e",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "IT costs were EUR 55,839 (656.9%) above budget: EUR 64,339 instead of the planned EUR 8,500.",
+     "de": "Die IT-Kosten lagen 55.839 EUR (656,9 %) über Budget: 64.339 EUR statt der geplanten 8.500 EUR."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "1900000273",
+      "1900000291"
+     ],
+     "en": "An ERP migration project for EUR 28,000 was booked in documents 1900000273 and 1900000291.",
+     "de": "Ein ERP-Migrationsprojekt über 28.000 EUR wurde in den Belegen 1900000273 und 1900000291 gebucht."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding",
+      "1900000291"
+     ],
+     "en": "Both documents have the same invoice number, only typed differently, so 1900000291 may be a duplicate. Should it be reversed?",
+     "de": "Beide Belege haben dieselbe Rechnungsnummer, nur anders geschrieben; 1900000291 ist möglicherweise doppelt gebucht. Soll der Beleg storniert werden?"
+    }
+   ]
+  },
+  {
+   "month": "11",
+   "line": "Battery and grid service revenue",
+   "comparison": "budget",
+   "fingerprint": "74374be4b23e0028",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Battery and grid service revenue was EUR 36,876 (49.8%) above budget. Grid services brought in EUR 65,536 instead of the planned EUR 30,000.",
+     "de": "Die Batterie- und Netzdienstleistungserlöse lagen 36.876 EUR (49,8 %) über Budget. Netzdienstleistungen brachten 65.536 EUR statt der geplanten 30.000 EUR."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "1800000055"
+     ],
+     "en": "The booking (document 1800000055) gives no reason: cause not visible in the data. Was this a one-off event, or can it be expected again?",
+     "de": "Die Buchung (Beleg 1800000055) nennt keinen Grund: Ursache in den Daten nicht sichtbar. War das ein einmaliges Ereignis, oder ist es wieder zu erwarten?"
+    }
+   ]
+  },
+  {
+   "month": "11",
+   "line": "Maintenance",
+   "comparison": "budget",
+   "fingerprint": "6f483f451c8996af",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Maintenance was EUR 99,117 (147.9%) below budget. It even shows a negative cost of EUR -32,117, which is not plausible.",
+     "de": "Die Instandhaltung lag 99.117 EUR (147,9 %) unter Budget. Sie zeigt sogar negative Kosten von -32.117 EUR, was nicht plausibel ist."
+    },
+    {
+     "kind": "cause",
+     "sources": [
+      "finding",
+      "1000000003"
+     ],
+     "en": "Most of the difference comes from a manual credit of EUR 96,000 with the text 'Adjustment' (document 1000000003). It should not be reported as a saving.",
+     "de": "Der größte Teil der Abweichung stammt aus einer manuellen Gutschrift über 96.000 EUR mit dem Text 'Adjustment' (Beleg 1000000003). Sie sollte nicht als Einsparung berichtet werden."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding",
+      "1000000003"
+     ],
+     "en": "Who posted document 1000000003, what is it for, and is there supporting paperwork?",
+     "de": "Wer hat Beleg 1000000003 gebucht, wofür, und gibt es Unterlagen dazu?"
+    }
+   ]
+  },
+  {
+   "month": "12",
+   "line": "Other operating costs",
+   "comparison": "budget",
+   "fingerprint": "d8692f58a3031161",
+   "statements": [
+    {
+     "kind": "fact",
+     "sources": [
+      "report"
+     ],
+     "en": "Other operating costs were EUR 44,971 (84.1%) below budget. Legal and audit costs were EUR 3,494 instead of the planned EUR 48,000.",
+     "de": "Die sonstigen Betriebskosten lagen 44.971 EUR (84,1 %) unter Budget. Die Rechts- und Prüfungskosten betrugen 3.494 EUR statt der geplanten 48.000 EUR."
+    },
+    {
+     "kind": "fact",
+     "sources": [
+      "finding"
+     ],
+     "en": "In 12/2025 there was an accrual of EUR 45,000 in this area. In 12/2026 there is none, so the saving may not be real.",
+     "de": "In 12/2025 gab es in diesem Bereich eine Rückstellung über 45.000 EUR. In 12/2026 fehlt sie, die Einsparung ist daher möglicherweise nicht echt."
+    },
+    {
+     "kind": "question",
+     "sources": [
+      "finding"
+     ],
+     "en": "No booking explains the difference: cause not visible in the data. Is the audit fee for 12/2026 still missing?",
+     "de": "Keine Buchung erklärt die Abweichung: Ursache in den Daten nicht sichtbar. Fehlt noch die Prüfungsgebühr für 12/2026?"
+    }
+   ]
+  }
+ ]
+}
